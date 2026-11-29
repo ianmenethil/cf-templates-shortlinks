@@ -94,13 +94,16 @@
         "description": "Token your own server sends as `Authorization: Bearer <token>` to create links through the API. Use a long random value, for example from `openssl rand -base64 32`."
       },
       "ALLOWED_HOSTS": {
-        "description": "Sites a link may point to, separated by commas, for example `ianmenethil.com,docs.ianmenethil.com`."
+        "description": "Sites a link may point to, separated by commas, for example `example.com,docs.example.com`. The default `example.com` is a placeholder: set this to your own sites."
       },
       "BRAND_NAME": {
         "description": "Company name shown in the admin panel."
       },
+      "ASSETS": {
+        "description": "Serves the built admin panel at `/admin`, after the Worker has checked the Cloudflare Access sign-in."
+      },
       "ACCESS_TEAM_DOMAIN": {
-        "description": "Your Cloudflare Access team domain, for example `https://menethil.cloudflareaccess.com`. The admin panel stays locked until this and `ACCESS_AUD` are set."
+        "description": "Your Cloudflare Access team domain, for example `https://your-team.cloudflareaccess.com`. The admin panel stays locked until this and `ACCESS_AUD` are set."
       },
       "ACCESS_AUD": {
         "description": "Application Audience (AUD) Tag of the Access application that protects `/admin`."
