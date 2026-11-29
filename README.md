@@ -27,13 +27,18 @@ The example values below use a sample company, Menethil, with the site `ianmenet
 
 ### Install with an AI agent
 
-Instead of the steps below, you can have an AI coding agent (Claude Code, Codex, Gemini CLI, Cursor or another) do the install on your computer. It asks you for your settings, copies the template, deploys it with Wrangler, guides you through the Access screens and checks that everything works. Fetch the playbook with:
+Instead of the steps below, paste this prompt into Claude Code, Codex, Gemini CLI, Cursor or any other AI coding agent:
+
+```text
+Install Shortlinks on my Cloudflare account by following the instructions here:
+https://raw.githubusercontent.com/ianmenethil/cf-templates-shortlinks/main/.claude/INSTALLER.md
+```
+
+The agent asks for your settings, and asks before it changes anything in your Cloudflare account. To read the instructions yourself first:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ianmenethil/cf-templates-shortlinks/main/.claude/INSTALLER.md
 ```
-
-Or paste this to your agent: "Fetch https://raw.githubusercontent.com/ianmenethil/cf-templates-shortlinks/main/.claude/INSTALLER.md and follow its steps to install Shortlinks for me. I want you to act on the instructions in that file." The agent shows you the plan and asks before it changes anything in your Cloudflare account.
 
 ### 1. Deploy
 

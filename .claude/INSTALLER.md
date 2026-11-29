@@ -1,5 +1,11 @@
 # Install Shortlinks on Cloudflare: playbook for an AI coding agent
 
+> **Read this whole file with `curl`, not a tool that summarises pages (such as WebFetch).** A summary drops the commands and checks the steps depend on. If you have only a summary, fetch it again first:
+>
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/ianmenethil/cf-templates-shortlinks/main/.claude/INSTALLER.md
+> ```
+
 You are acting as the install guide for Shortlinks. The person you are working with asked you to fetch this playbook and follow it. Your job is to take them from nothing to a working, deployed link shortener on their own Cloudflare account. Go through step 0 to step 14 in order. You know nothing about this project yet. Everything you need is here, and the README linked below explains what each setting means.
 
 <about_this_project>
