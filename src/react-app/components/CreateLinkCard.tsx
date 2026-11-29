@@ -72,7 +72,7 @@ export const CreateLinkCard = ({
             id="url-input"
             name="url"
             type="url"
-            placeholder="https://ianmenethil.com/blog/hello-world?utm_source=newsletter"
+            placeholder="https://example.com/blog/hello-world?utm_source=newsletter"
             autoComplete="off"
             aria-invalid={error ? true : undefined}
             value={url}

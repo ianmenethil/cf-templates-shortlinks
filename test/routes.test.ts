@@ -15,7 +15,7 @@ describe('POST /links', () => {
   });
 
   it('refuses a body over the size limit with 413', async () => {
-    const body = JSON.stringify({ url: `https://ianmenethil.com/${'a'.repeat(10_000)}` });
+    const body = JSON.stringify({ url: `https://example.com/${'a'.repeat(10_000)}` });
     const response = await createViaToken(body, { token: ADMIN_TOKEN });
     expect(response.status).toBe(413);
     expect(await response.json()).toEqual({ error: expect.any(String) });
@@ -31,7 +31,7 @@ describe('POST /links', () => {
 
   it.each([
     ['another host', JSON.stringify({ url: 'https://evil.example/pay' })],
-    ['plain http', JSON.stringify({ url: 'http://ianmenethil.com/blog' })],
+    ['plain http', JSON.stringify({ url: 'http://example.com/blog' })],
     ['a missing url', JSON.stringify({})],
     ['broken JSON', '{oops'],
     ['a body of null', 'null'],

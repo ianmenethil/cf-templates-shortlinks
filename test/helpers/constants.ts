@@ -14,4 +14,4 @@ export const ORIGIN = 'https://go.ianmenethil.com';
 export const VISITOR_IP = '203.0.113.1';
 
 /** A destination on an allowed host, with a query string. */
-export const DESTINATION = 'https://ianmenethil.com/blog/hello-world?utm_source=newsletter';
+export const DESTINATION = 'https://example.com/blog/hello-world?utm_source=newsletter';

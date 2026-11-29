@@ -102,7 +102,7 @@ describe('admin API', () => {
   it('tells the panel who is signed in and the brand name', async () => {
     const response = await adminApi('/me');
     expect(response.status).toBe(200);
-    expect(await response.json()).toEqual({ email: ADMIN_EMAIL, brand: 'Menethil' });
+    expect(await response.json()).toEqual({ email: ADMIN_EMAIL, brand: 'Shortlinks' });
   });
 
   it('tells browsers and caches not to keep its answers', async () => {
@@ -135,7 +135,7 @@ describe('admin API', () => {
   });
 
   it('refuses a body over the size limit with 413', async () => {
-    const response = await createViaAdmin(`https://ianmenethil.com/${'a'.repeat(10_000)}`);
+    const response = await createViaAdmin(`https://example.com/${'a'.repeat(10_000)}`);
     expect(response.status).toBe(413);
     expect(await response.json()).toEqual({ error: expect.any(String) });
   });
@@ -182,7 +182,7 @@ describe('admin API answers only its own panel', () => {
     const response = await adminApi('/links', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded', Origin: OTHER_SITE, 'Sec-Fetch-Site': 'cross-site' },
-      body: 'url=https%3A%2F%2Fianmenethil.com%2F',
+      body: 'url=https%3A%2F%2Fexample.com%2F',
     });
     expect(response.status).toBe(403);
   });
