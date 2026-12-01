@@ -153,4 +153,4 @@ Links created in the last minute can take that long to appear after a page reloa
 
 ## License
 
-[MIT](./LICENSE)
+Provided as is, without warranty of any kind, under the [MIT License](./LICENSE).
